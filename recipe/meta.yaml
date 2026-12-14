@@ -3,7 +3,7 @@
 
 package:
   name: r-ggcorrplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8c349e369112da4b79e1dd8c1eacbfdc78ae859bb7117a29e937f1d7e818afde
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
